@@ -10,7 +10,7 @@ export const ChallengesTab: React.FC = () => {
       bgColor: 'bg-amber-500/20',
       title: '1. Radiation & Single Event Upsets',
       hazard: 'High-energy protons and galactic cosmic rays strike sub-3nm silicon transistors, flipping bits in SRAM/HBM memory and inducing destructive latch-ups.',
-      solution: 'Triple Modular Redundancy (TMR), algorithmic checkpoint-restart protocols, and boronated polymer shielding (used in NVIDIA Space-1 modules).',
+      solution: 'Triple Modular Redundancy (TMR), algorithmic checkpoint-restart protocols, and boronated polymer shielding; NVIDIA\'s space-rated Kyber Galaxy rack adds radiation tolerance and single-event upset recovery.',
     },
     {
       id: 2,

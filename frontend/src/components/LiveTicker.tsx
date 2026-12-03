@@ -42,11 +42,15 @@ export const LiveTicker: React.FC<LiveTickerProps> = ({ telemetry }) => {
             </span>
             <span className="inline-flex items-center gap-1">
               <Cpu className="w-3 h-3 text-indigo-400 inline" />
-              <strong>SpaceX Starmind:</strong> 150kW AI1 Nodes with NVIDIA Vera Rubin NVL72
+              <strong>SpaceX Starmind:</strong> FCC-Authorized (1M Sats) &bull; 150kW AI1 with NVIDIA Kyber Galaxy
             </span>
             <span className="inline-flex items-center gap-1">
               <Zap className="w-3 h-3 text-pink-400 inline" />
-              <strong>Starcloud:</strong> $450M Raised &bull; Launch Q4 2026
+              <strong>Starcloud:</strong> $450M Raised &bull; Starcloud-2 Launch Jan 2027
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <Cpu className="w-3 h-3 text-cyan-400 inline" />
+              <strong>Google Suncatcher:</strong> TPU Prototype In Orbit &bull; Twin Linked Sats 2027
             </span>
           </div>
         </div>

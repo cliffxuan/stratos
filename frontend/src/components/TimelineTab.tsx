@@ -14,8 +14,9 @@ export const TimelineTab: React.FC<TimelineTabProps> = ({ timeline }) => {
     { id: 'spacex', label: 'SpaceX' },
     { id: 'starcloud', label: 'Starcloud' },
     { id: 'google', label: 'Google' },
-    { id: 'europe', label: 'EU / ASCEND' },
+    { id: 'europe', label: 'Europe' },
     { id: 'hardware', label: 'Hardware / NVIDIA' },
+    { id: 'entrants', label: 'New Entrants' },
   ];
 
   const filteredTimeline = selectedCategory === 'all' 
@@ -54,13 +55,13 @@ export const TimelineTab: React.FC<TimelineTabProps> = ({ timeline }) => {
       <div className="glass-card p-8 rounded-3xl border border-indigo-500/30 relative overflow-hidden bg-gradient-to-br from-indigo-950/50 via-slate-900/80 to-purple-950/50">
         <div className="flex flex-wrap items-center gap-2 mb-4">
           <span className="px-2.5 py-1 rounded-full bg-pink-500 text-white text-[11px] font-extrabold uppercase tracking-wider">BREAKING DEVELOPMENT</span>
-          <span className="text-xs font-mono text-slate-400">August 2026</span>
+          <span className="text-xs font-mono text-slate-400">25 November 2026</span>
         </div>
         <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-3">
-          Elon Musk Unveils SpaceX "Project Starmind" with NVIDIA Vera Rubin AI1 Constellation
+          FCC Authorizes SpaceX "Starmind": Up to 1 Million AI1 Orbital Data Center Satellites
         </h3>
         <p className="text-slate-300 leading-relaxed max-w-4xl text-sm sm:text-base mb-6">
-          SpaceX has officially entered the orbital data center market with <strong>Project Starmind</strong>, a dedicated constellation of heavy compute satellites designed to power next-generation agentic AI and Grok models directly from Low Earth Orbit. Engineered with <strong>20-meter vertical chassis</strong> and <strong>70-meter deployable liquid radiator wings</strong>, each satellite node integrates space-optimized <strong>NVIDIA Vera Rubin NVL72</strong> architectures. Initial launches are targeted for <strong>Q4 2027</strong> via Starship from the Bastrop, TX Gigasat facility, with FCC filings exploring an eventual constellation of up to one million compute-enabled nodes.
+          The FCC has given SpaceX the first-ever authorization for an orbital data center constellation: <strong>Starmind</strong>, up to <strong>one million</strong> solar-powered compute satellites in 500–1,002 km shells. SpaceX must have its first satellite operating by <strong>November 2033</strong>, 10% of the fleet by 2035 and 50% by 2038. Each first-generation <strong>AI1</strong> satellite stands <strong>20 meters tall</strong> with a <strong>70-meter wingspan</strong> and delivers 150 kW peak compute. It is built around <strong>NVIDIA Kyber Galaxy</strong>, a space-rated Vera Rubin NVL72 rack unveiled on 1 December 2026, and relays results to Earth over Starlink's laser mesh. Musk is targeting first launches in <strong>Q4 2027</strong> on Starship, with "significant scale" in 2028.
         </p>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs font-mono">
           <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800">
@@ -69,11 +70,11 @@ export const TimelineTab: React.FC<TimelineTabProps> = ({ timeline }) => {
           </div>
           <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800">
             <span className="text-slate-400 block">Compute Partner</span>
-            <span className="font-bold text-indigo-400 text-sm">NVIDIA Vera Rubin</span>
+            <span className="font-bold text-indigo-400 text-sm">NVIDIA Kyber Galaxy</span>
           </div>
           <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800">
-            <span className="text-slate-400 block">Active Cooling</span>
-            <span className="font-bold text-emerald-400 text-sm">70m Liquid Radiators</span>
+            <span className="text-slate-400 block">FCC Authorization</span>
+            <span className="font-bold text-emerald-400 text-sm">1,000,000 Satellites</span>
           </div>
           <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800">
             <span className="text-slate-400 block">Launch Target</span>
@@ -105,6 +106,16 @@ export const TimelineTab: React.FC<TimelineTabProps> = ({ timeline }) => {
             </div>
             <h4 className="text-lg font-bold text-white mb-2">{item.title}</h4>
             <p className="text-sm text-slate-300 leading-relaxed">{item.summary}</p>
+            {item.source_url && (
+              <a
+                href={item.source_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-3 text-xs font-semibold text-indigo-400 hover:text-indigo-300"
+              >
+                Source &rarr;
+              </a>
+            )}
           </div>
         ))}
       </div>
