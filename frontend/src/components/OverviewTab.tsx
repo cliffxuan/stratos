@@ -101,7 +101,7 @@ export const OverviewTab: React.FC<OverviewTabProps> = ({ onSelectTab }) => {
           </div>
           <h3 className="text-xs font-bold text-slate-400 uppercase tracking-wider">In-Orbit AI Training</h3>
           <p className="text-3xl font-extrabold text-cyan-400 mt-1">H100 <span className="text-sm font-normal text-slate-400">Heritage</span></p>
-          <p className="text-xs text-slate-400 mt-2">Starcloud-1 trained NanoGPT in orbit; SpaceX AI1 & Google Suncatcher in test pipeline.</p>
+          <p className="text-xs text-slate-400 mt-2">Starcloud-1 trained NanoGPT in orbit; Google Suncatcher ran Gemma on a TPU in orbit (Oct 2026); SpaceX AI1 targets Q4 2027.</p>
         </div>
       </div>
 
@@ -197,7 +197,7 @@ export const OverviewTab: React.FC<OverviewTabProps> = ({ onSelectTab }) => {
               <span className="text-[10px] px-2 py-0.5 rounded bg-pink-500/10 text-pink-300 border border-pink-500/20">Project Starmind</span>
             </div>
             <h4 className="font-bold text-white text-sm mb-1">AI1 Satellite Constellation</h4>
-            <p className="text-xs text-slate-400">20m tall compute nodes with 70m deployable radiator wings powered by NVIDIA Vera Rubin NVL72 architectures for agentic AI workloads.</p>
+            <p className="text-xs text-slate-400">FCC-authorized (Nov 2026) for up to 1M satellites. 20m tall, 70m wingspan, 150kW nodes built around NVIDIA Kyber Galaxy, a space-rated Vera Rubin NVL72 rack. First launch targeted Q4 2027.</p>
           </div>
 
           <div className="p-5 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition">
@@ -206,7 +206,7 @@ export const OverviewTab: React.FC<OverviewTabProps> = ({ onSelectTab }) => {
               <span className="text-[10px] px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-300 border border-indigo-500/20">$450M Total Raised</span>
             </div>
             <h4 className="font-bold text-white text-sm mb-1">Starcloud-1 & Starcloud-2</h4>
-            <p className="text-xs text-slate-400">World's first orbital H100 AI training (Nov 2025). Starcloud-2 multi-GPU cluster scheduled for Q4 2026 launch backed by NVIDIA and Cisco.</p>
+            <p className="text-xs text-slate-400">World's first orbital H100 LLM training (Dec 2025). The 8kW Starcloud-2 GPU cluster has cleared vibration testing for a January 2027 launch; NVIDIA and Cisco joined its $2.3B round.</p>
           </div>
 
           <div className="p-5 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition">
@@ -215,16 +215,16 @@ export const OverviewTab: React.FC<OverviewTabProps> = ({ onSelectTab }) => {
               <span className="text-[10px] px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">Project Suncatcher</span>
             </div>
             <h4 className="font-bold text-white text-sm mb-1">Orbital TPU Fleets</h4>
-            <p className="text-xs text-slate-400">Radiation-tested TPU Trillium (v6e) nodes linked via high-speed optical crosslinks; orbital prototype mission planned with Planet Labs.</p>
+            <p className="text-xs text-slate-400">Planet-built TPU prototype launched Oct 2026 and returned its first Gemma 4 response. Twin optically linked satellites follow in 2027, then rack-scale satellites on New Glenn in Q1 2029.</p>
           </div>
 
           <div className="p-5 rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition">
             <div className="flex items-center justify-between mb-3">
-              <span className="text-xs font-bold text-emerald-400">EU ASCEND</span>
-              <span className="text-[10px] px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">Thales Alenia Space</span>
+              <span className="text-xs font-bold text-emerald-400">Europe</span>
+              <span className="text-[10px] px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">Thales Alenia &times; Cisco</span>
             </div>
-            <h4 className="font-bold text-white text-sm mb-1">200MW Sovereign Cloud</h4>
-            <p className="text-xs text-slate-400">EU Commission study confirmed technical viability of 200MW space data centers to bypass European grid caps and protect digital sovereignty.</p>
+            <h4 className="font-bold text-white text-sm mb-1">Sovereign Orbital Cloud</h4>
+            <p className="text-xs text-slate-400">The EU ASCEND study found space data centers feasible (goal: 1GW before 2050). In Dec 2026 Thales Alenia Space and Cisco began designing Europe's first orbital computing infrastructure, targeting the early 2030s.</p>
           </div>
         </div>
       </div>

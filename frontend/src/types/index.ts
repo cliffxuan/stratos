@@ -9,7 +9,7 @@ export type TabId =
   | 'challenges' 
   | 'media';
 
-export type TimelineCategory = 'all' | 'spacex' | 'starcloud' | 'google' | 'europe' | 'hardware';
+export type TimelineCategory = 'all' | 'spacex' | 'starcloud' | 'google' | 'europe' | 'hardware' | 'entrants';
 
 export interface TelemetryData {
   last_fetch: number;

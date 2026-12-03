@@ -23,7 +23,7 @@
     {
       "id": "nv-vera-rubin-space",
       "vendor": "NVIDIA",
-      "model": "Space-1 Vera Rubin NVL72",
+      "model": "Space-1 Vera Rubin Module",
       "generation": "2026 Space-Rated",
       "tdp_watts": 1200,
       "bf16_tflops": 4500,
@@ -37,8 +37,8 @@
       "radiator_area_m2_per_kw": 1.305,
       "cooling_loop": "Two-Phase Ammonia (NH3) Loop",
       "operating_junction_temp_c": 75,
-      "status": "Production (Q4 2026 Target)",
-      "heritage": "SpaceX Project Starmind AI1 Core"
+      "status": "Announced Mar 2026 (Availability TBA)",
+      "heritage": "Starcloud & Cowboy Space Future Missions"
     },
     {
       "id": "nv-h100-cots",
@@ -97,7 +97,7 @@
       "radiator_area_m2_per_kw": 1.305,
       "cooling_loop": "Direct Heat-Pipe Evaporator",
       "operating_junction_temp_c": 75,
-      "status": "Orbital Prototype (2027)",
+      "status": "Radiation Tested (2025); Suncatcher TPUs In Orbit (Oct 2026)",
       "heritage": "Google Project Suncatcher with Planet Labs"
     },
     {

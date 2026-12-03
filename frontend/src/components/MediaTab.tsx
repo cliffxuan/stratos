@@ -43,13 +43,13 @@ export const MediaTab: React.FC = () => {
   const papers = [
     {
       title: 'European Commission ASCEND Feasibility Final Report',
-      authors: 'Thales Alenia Space, ArianeGroup, Carbone 4 (2026)',
+      authors: 'Thales Alenia Space, ArianeGroup, Carbone 4 (2024)',
       badge: 'EU Horizon',
       badgeColor: 'text-emerald-400',
     },
     {
       title: 'Project Suncatcher: Solar-Powered Orbital ML Clusters',
-      authors: 'Google Research & Planet Labs Technical Report (2025/2026)',
+      authors: 'Google Research (arXiv 2025; peer-reviewed in Joule, 2026)',
       badge: 'Google ML',
       badgeColor: 'text-blue-400',
     },

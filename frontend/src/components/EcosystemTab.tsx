@@ -66,7 +66,7 @@ export const EcosystemTab: React.FC = () => {
               <span className="px-2 py-1 rounded bg-slate-800 text-slate-300 font-mono text-[10px]">Alternative Heavy</span>
             </div>
             <p className="text-xs text-slate-300 leading-relaxed">
-              New Glenn provides commercial multi-megawatt cluster deployment capabilities with its massive 7-meter payload fairing, giving commercial space data operators redundancy against single-provider launch bottlenecks.
+              New Glenn provides commercial multi-megawatt cluster deployment capabilities with its massive 7-meter payload fairing, giving commercial space data operators redundancy against single-provider launch bottlenecks. Blue Origin has filed for its own 51,600-satellite orbital data center constellation (Mar 2026) and will fly Google's first heavy-lift Suncatcher mission in Q1 2029.
             </p>
             <div className="grid grid-cols-3 gap-2 pt-2 text-center text-xs font-mono">
               <div className="p-2 rounded-xl bg-slate-900/60 border border-slate-800">
@@ -103,11 +103,11 @@ export const EcosystemTab: React.FC = () => {
             </div>
             <h4 className="font-bold text-white text-base">Starcloud (Lumen Orbit)</h4>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Pioneered in-orbit GPU compute with Starcloud-1 (H100 NanoGPT training, Nov 2025). Building commercial constellation for AI training and inference with NVIDIA Space-1 Vera Rubin modules.
+              Pioneered in-orbit GPU compute with Starcloud-1 (H100 NanoGPT training, Dec 2025). Next is the 8kW Starcloud-2, then Starship-launched Starcloud-3 with NVIDIA Space-1 Vera Rubin modules. FCC application pending for up to 88,000 satellites.
             </p>
             <div className="pt-2 border-t border-slate-800/80 text-[11px] text-slate-300 space-y-1">
-              <div><strong>Funding:</strong> $450M (NVIDIA, Cisco, Benchmark)</div>
-              <div><strong>Next Launch:</strong> Starcloud-2 Cluster (Q4 2026)</div>
+              <div><strong>Funding:</strong> $450M (Manhattan West, NVIDIA, Cisco, Benchmark)</div>
+              <div><strong>Next Launch:</strong> Starcloud-2 (Jan 2027)</div>
             </div>
           </div>
 
@@ -116,11 +116,11 @@ export const EcosystemTab: React.FC = () => {
               <div className="w-10 h-10 rounded-xl bg-pink-500/20 text-pink-400 flex items-center justify-center">
                 <Brain className="w-5 h-5" />
               </div>
-              <span className="px-2 py-0.5 rounded bg-pink-500/20 text-pink-300 font-mono text-[10px]">Announced 2026</span>
+              <span className="px-2 py-0.5 rounded bg-pink-500/20 text-pink-300 font-mono text-[10px]">FCC Authorized</span>
             </div>
             <h4 className="font-bold text-white text-base">SpaceX Project Starmind</h4>
             <p className="text-xs text-slate-400 leading-relaxed">
-              SpaceX's AI1 mega-constellation featuring NVIDIA Vera Rubin NVL72 compute and 70m deployable liquid radiators. Fabricated at Bastrop Gigasat factory to power Grok models.
+              SpaceX's AI1 mega-constellation, built around NVIDIA Kyber Galaxy (a space-rated Vera Rubin NVL72 rack co-designed with SpaceX). The FCC authorized up to 1 million satellites on 25 Nov 2026.
             </p>
             <div className="pt-2 border-t border-slate-800/80 text-[11px] text-slate-300 space-y-1">
               <div><strong>Node Size:</strong> 20m height / 70m wingspan</div>
@@ -137,11 +137,11 @@ export const EcosystemTab: React.FC = () => {
             </div>
             <h4 className="font-bold text-white text-base">Google Project Suncatcher</h4>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Google Research architecture deploying modular solar satellite fleets equipped with custom TPU Trillium (v6e) processors linked by high-throughput free-space optical laser bridges.
+              Google Research moonshot for fleets of solar-powered TPU satellites linked by free-space optical links. A Planet-built prototype carrying four TPUs launched in Oct 2026 and ran Gemma 4 in orbit.
             </p>
             <div className="pt-2 border-t border-slate-800/80 text-[11px] text-slate-300 space-y-1">
-              <div><strong>Silicon:</strong> Google TPU Trillium v6e</div>
-              <div><strong>Test Mission:</strong> 2 Sats with Planet Labs (2027)</div>
+              <div><strong>Silicon:</strong> Google TPUs (Trillium radiation-tested)</div>
+              <div><strong>Roadmap:</strong> Twin linked sats (2027) &bull; New Glenn (Q1 2029)</div>
             </div>
           </div>
 
@@ -152,13 +152,13 @@ export const EcosystemTab: React.FC = () => {
               </div>
               <span className="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-mono text-[10px]">EU Sovereign</span>
             </div>
-            <h4 className="font-bold text-white text-base">EU Project ASCEND</h4>
+            <h4 className="font-bold text-white text-base">EU ASCEND &amp; Thales–Cisco</h4>
             <p className="text-xs text-slate-400 leading-relaxed">
-              European Commission initiative led by Thales Alenia Space. Validated 200MW space clusters to bypass EU grid saturation, eliminate carbon footprint, and secure European digital sovereignty.
+              The Horizon Europe ASCEND study led by Thales Alenia Space (results June 2024) found space data centers feasible for Europe's net-zero and sovereignty goals. In Dec 2026 Thales Alenia Space and Cisco began designing Europe's first orbital computing infrastructure.
             </p>
             <div className="pt-2 border-t border-slate-800/80 text-[11px] text-slate-300 space-y-1">
-              <div><strong>Cluster Size:</strong> 200 Megawatts baseline</div>
-              <div><strong>Target Launcher:</strong> Ariane Next / Eco-heavy</div>
+              <div><strong>Capacity Goal:</strong> 1 Gigawatt before 2050</div>
+              <div><strong>Full Capability:</strong> Early 2030s (Thales–Cisco)</div>
             </div>
           </div>
         </div>
@@ -178,7 +178,7 @@ export const EcosystemTab: React.FC = () => {
               <h4 className="font-bold text-white text-base">NVIDIA Space Architecture</h4>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Developed the <strong>Space-1 Vera Rubin module</strong> and <strong>Vera CPU</strong> with hardware-level Triple Modular Redundancy (TMR) to mitigate cosmic ray bit-flips without heavy lead penalties.
+              Announced the <strong>Space-1 Vera Rubin Module</strong> (Mar 2026, up to 25x H100 AI compute for space inference) and <strong>Kyber Galaxy</strong> (Dec 2026), a space-rated Vera Rubin NVL72 rack with radiation tolerance and single-event upset recovery, co-designed with SpaceX.
             </p>
           </div>
 
@@ -188,7 +188,7 @@ export const EcosystemTab: React.FC = () => {
               <h4 className="font-bold text-white text-base">Kepler Communications</h4>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Provides commercial low-latency optical data relay networks (Aether mesh), enabling multi-gigabit orbital cross-links and direct downlinks to ground stations.
+              Runs the first commercial optical data relay network: 10 Tranche 1 satellites launched in Jan 2026, in commercial service since Aug 2026, with SDA-compatible laser links and on-orbit GPU compute. The 100 Gbps Tranche 2 deploys from 2028.
             </p>
           </div>
 
